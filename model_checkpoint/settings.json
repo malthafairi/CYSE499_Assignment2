@@ -1,0 +1,25 @@
+{
+  "base_model": "bert-base-uncased",
+  "max_content_tokens": 510,
+  "chunking": "split token ids into equal chunks of at most 510 tokens, add [CLS] and [SEP]",
+  "pooling": "mean of real token vectors per chunk (padding left out), then mean of chunk vectors",
+  "scale": true,
+  "head": "linear",
+  "hidden": 128,
+  "emb_dim": 768,
+  "lr": 0.01,
+  "epochs": 100,
+  "batch_size": 16,
+  "class_weights": [
+    3.0,
+    1.0
+  ],
+  "optimizer": "Adam",
+  "seed": 42,
+  "labels": {
+    "0": "negative",
+    "1": "positive"
+  },
+  "torch_version": "2.10.0+cpu",
+  "transformers_version": "5.20.2"
+}
